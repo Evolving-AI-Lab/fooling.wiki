@@ -1,4 +1,4 @@
-The ImageNet [experiment](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images.cpp) takes ~4 days x 128 cores to run on the cluster. To test evolving images quickply, you can:
+The ImageNet [experiment](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images.cpp) takes ~4 days x 128 cores to run on the cluster. To test evolving images quickly, you can:
 
 * Use the test experiment `dl_map_elites_images_test.cpp` [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images_test.cpp).
 
