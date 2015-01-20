@@ -9,6 +9,7 @@ This experiment should evolve 28x28 color images in 10 ImageNet classes from 1-1
 
 Please note the settings configured differently from the real experiment:
 
+```C++
      // Evolve towards 10 ImageNet classes instead of 1000
      SFERES_CONST size_t res_y = 10;  // e.g. 1000
      SFERES_CONST int num_categories = 10;  //e.g. 1000
@@ -27,3 +28,4 @@ Please note the settings configured differently from the real experiment:
 
      // Use only 1 center crop as configured in the prototxt
      SFERES_CONST bool use_crops = false; 
+```
