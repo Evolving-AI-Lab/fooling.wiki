@@ -1,4 +1,5 @@
-Welcome to the Fooling wiki!
+Welcome to the wiki!
 
-Configure your experiments:
-* [How to test the evolutionary framework quickly](https://github.com/Evolving-AI-Lab/fooling/wiki/How-to-test-the-evolutionary-framework-quickly)
+* Evolutionary framework: Sferes + Caffe
+  * [How to test the evolutionary framework quickly](https://github.com/Evolving-AI-Lab/fooling/wiki/How-to-test-the-evolutionary-framework-quickly)
+  * [How to interpret the result files](https://github.com/Evolving-AI-Lab/fooling/wiki/How-to-interpret-the-result-files)
