@@ -3,4 +3,4 @@ The original Installation guide is the pdf [version](https://github.com/Evolving
 #Troubleshooting
 1. If sferes can't find your CUDA and Caffe dynamic libraries 
 
-> add obj.libpath to the wscript for exp/images to find libcudart and libcaffe
+> Add obj.libpath to the wscript for exp/images to find libcudart and libcaffe
