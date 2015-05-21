@@ -10,6 +10,6 @@ You can adjust the dump_period setting [here](https://github.com/Evolving-AI-Lab
 
 3. Where do I get the pre-trained Caffe models?
 > For AlexNet, please download on Caffe's Model Zoo.
-> For MNIST, you can grab it [here](https://github.com/Evolving-AI-Lab/fooling/tree/master/model/lenet). 
+> For LeNet, you can grab it [here](https://github.com/Evolving-AI-Lab/fooling/tree/master/model/lenet). 
 
 Please feel free to create Github [issues](https://github.com/Evolving-AI-Lab/fooling/issues) if you run into problems.
