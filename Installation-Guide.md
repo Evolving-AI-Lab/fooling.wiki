@@ -1,4 +1,4 @@
-The original Installation guide is the pdf [version](https://github.com/Evolving-AI-Lab/fooling/blob/master/Installation_Guide.pdf)(which will be posted here).
+The original Installation guide is the pdf [version](https://github.com/Evolving-AI-Lab/fooling/blob/master/Installation_Guide.pdf) (which will be posted here).
 
 #Troubleshooting
 1. If sferes can't find your CUDA and Caffe dynamic libraries 
