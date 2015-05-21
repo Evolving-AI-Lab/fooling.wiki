@@ -8,5 +8,8 @@ The original Installation guide is the pdf [version](https://github.com/Evolving
 > There is a flag for printing out results (fitness + images) every N generations.
 You can adjust the dump_period setting [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images.cpp#L159). 
 
+3. Where do I get the pre-trained Caffe models?
+> For AlexNet, please download on Caffe's Model Zoo.
+> For MNIST, you can grab it [here](https://github.com/Evolving-AI-Lab/fooling/tree/master/model/lenet). 
 
 Please feel free to create Github [issues](https://github.com/Evolving-AI-Lab/fooling/issues) if you run into problems.
