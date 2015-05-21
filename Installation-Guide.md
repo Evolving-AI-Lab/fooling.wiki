@@ -2,7 +2,11 @@ The original Installation guide is the pdf [version](https://github.com/Evolving
 
 #Troubleshooting
 1. If Sferes (Waf) can't find your CUDA and Caffe dynamic libraries 
-
 > Add obj.libpath to the wscript for exp/images to find libcudart and libcaffe
+
+2. Is there a way to monitor the progress of the experiments?
+> There is a flag for printing out results (fitness + images) every N generations.
+You can adjust the dump_period setting [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images.cpp#L159). 
+
 
 Please feel free to create Github [issues](https://github.com/Evolving-AI-Lab/fooling/issues) if you run into problems.
