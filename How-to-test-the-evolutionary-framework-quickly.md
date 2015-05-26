@@ -1,6 +1,8 @@
-The ImageNet [experiment](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images.cpp) takes ~4 days x 128 cores to run on the cluster. To test evolving images quickly, you can:
+The ImageNet [experiment](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images.cpp) takes ~4 days x 128 cores to run on the cluster. To test evolving images quickly, you can choose to either:
 
-* Use the test experiment `dl_map_elites_images_test.cpp` [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images_test.cpp).
+1. Run the MNSIT experiment `dl_map_elites_images_mnist` [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images_mnist.cpp).
+
+2. Run the test ImageNet experiment `dl_map_elites_images_test.cpp` [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images_test.cpp). If you choose this option #2, please follow the steps below:
 
 * Then configure **waf** to compile your experiment. In wscript [file](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/wscript), update the `obj.source` property to: 
 `obj.source = 'dl_map_elites_images_test.cpp'`
