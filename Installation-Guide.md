@@ -12,4 +12,7 @@ You can adjust the dump_period setting [here](https://github.com/Evolving-AI-Lab
 > For AlexNet, please download on Caffe's Model Zoo.
 > For LeNet, you can grab it [here](https://github.com/Evolving-AI-Lab/fooling/tree/master/model/lenet). 
 
+4. How do I run the experiments on my local machine without MPI?
+> You can enable MPI or non-MPI mode by commenting/uncommenting a line [here](https://github.com/Evolving-AI-Lab/fooling/blob/master/sferes/exp/images/dl_map_elites_images_mnist.cpp#L190-L191). It can be simple eval::Eval (single-core), eval::Mpi (distributed for clusters).
+
 Please feel free to create Github [issues](https://github.com/Evolving-AI-Lab/fooling/issues) if you run into problems.
