@@ -2,7 +2,7 @@ The original Installation guide is the pdf [version](https://github.com/Evolving
 
 #Troubleshooting
 1. If Sferes (Waf) can't find your CUDA and Caffe dynamic libraries 
-> Add obj.libpath to the wscript for exp/images to find libcudart and libcaffe
+> Add obj.libpath to the wscript for exp/images to find libcudart and libcaffe or you can use LD_LIBRARY_PATH (for Linux).
 
 2. Is there a way to monitor the progress of the experiments?
 > There is a flag for printing out results (fitness + images) every N generations.
